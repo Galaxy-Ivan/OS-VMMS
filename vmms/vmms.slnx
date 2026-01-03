@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="vmms.vcxproj" Id="5d84e248-bf78-4d2d-8fe1-b98b633e95b0" />
+</Solution>

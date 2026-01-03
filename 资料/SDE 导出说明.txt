@@ -1,0 +1,3 @@
+本项目使用 sde-external-9.58.0-2025-06-16-win，执行以下命令，捕获 trace_start() 起，trace_stop() 的所有执行记录
+
+sde -debugtrace -odebugtrace D:\mem\mem_log.txt -start_address trace_start -stop_address trace_stop -- D:\mem\win32.exe
